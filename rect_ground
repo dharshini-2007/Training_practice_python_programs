@@ -1,0 +1,8 @@
+length = int(input())
+breadth = int(input())
+
+perimeter = 2 * (length + breadth)
+area = length * breadth
+
+print("The Required length is",perimeter)
+print("The Required quantity of the carpet is ",area)
