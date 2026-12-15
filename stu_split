@@ -1,0 +1,7 @@
+n = int(input("Number of total students:"))
+t = int(input("Number of teams :"))
+
+students = int(n/t)
+leftout = n % t
+
+print("The number of students in each team is ",students,"and the left out is",leftout)
