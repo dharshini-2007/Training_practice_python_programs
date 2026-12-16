@@ -1,0 +1,11 @@
+#If the current year is less than the birth year, a century change has occurred,
+so calculate age using (100 - birth year) + current year; otherwise, subtract the birth year from the current year.#
+birth = int(input())
+current = int(input())
+
+if current < birth:
+    age = (100 - birth) + current
+else:
+    age = current - birth
+
+print(age)
