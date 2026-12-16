@@ -1,0 +1,11 @@
+cost_price = int(input())
+one_mango = int(input())
+
+selling_price = 12 * one_mango
+
+if (selling_price > cost_price):
+    profit = selling_price - cost_price
+    print("profit:",profit)
+else:
+    loss = cost_price - selling_price
+    print("Loss:",loss)
