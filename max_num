@@ -1,0 +1,13 @@
+n = int(input("Enter the no of element:"))
+
+num = []
+
+for i in range(n):
+    val = int(input("Enter the element:"))
+    num.append(val)
+print(num) 
+max = num[0]
+for i in num:
+    if ( i > max):
+        max = i
+print("Maximum number:",max)
