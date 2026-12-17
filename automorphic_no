@@ -1,0 +1,8 @@
+n = int(input("Enter the number:"))
+square = n*n
+digits = len(str(n))
+
+if (square % (10**digits)) == n:
+    print("Automorphic number")
+else:
+    print("Not Automorphic number")
