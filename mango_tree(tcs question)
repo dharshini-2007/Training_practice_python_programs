@@ -1,0 +1,11 @@
+r = int(input("Enter the number of columns:"))
+c = int(input("Enter the number of rows:"))
+t = int(input("Enter the number of tree:"))
+total = r * c
+
+if(t > r and t <= r+ r):
+    print(" It is a Mango tree")
+elif (t >total-r-r and t <= total-r):
+    print("It is a Mango tree")
+else:
+    print("Not mango tree")
