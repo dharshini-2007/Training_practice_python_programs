@@ -1,0 +1,32 @@
+r = int(input("Enter the number of row:"))
+c = int(input("Enter the number of column:"))
+a = []
+b = []
+result = []
+
+for i in range(r):
+    row = []
+    for j in range(c):
+        row.append(int(input("Enet the element:")))
+    a.append(row)
+for i in range(r):
+    row = []
+    for j in range(c):
+        row.append(int(input("Enter the elemnt:")))
+    b.append(row)  
+
+for i in range(r):
+    row = []
+    for j in range(c):
+        total = 0
+        for k in rang(c):
+            total = total + a[i][k] * b[k][j]
+        row.append(total)
+    result.append(row)
+    
+        
+        
+    
+        
+    
+    
