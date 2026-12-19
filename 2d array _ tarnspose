@@ -1,0 +1,14 @@
+row = int(input("Enter the number of rows:"))
+column = int(input("Enter the number of columns:"))
+l =[]
+for i in range(row):
+    r = []
+    for j in range(column):
+        r.append(int(input("Enter the number:")))
+    l.append(r)    
+
+for i in range(column):
+    for j in range(row):
+        print(l[j][i],end = " ")
+    print()   
+print(l)    
